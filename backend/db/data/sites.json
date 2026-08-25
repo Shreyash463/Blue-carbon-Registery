@@ -1,0 +1,69 @@
+[
+  {
+    "id": "SITE-001",
+    "name": "Sundarbans West",
+    "state": "West Bengal",
+    "latitude": 21.95,
+    "longitude": 88.9,
+    "area_hectares": 4260,
+    "dominant_species": [
+      "Heritiera fomes",
+      "Excoecaria agallocha"
+    ],
+    "status": "active",
+    "last_verified": "2026-08-25T07:04:50.000215+00:00",
+    "last_canopy_cover": 72.68,
+    "total_credits_minted": 500,
+    "verification_count": 1
+  },
+  {
+    "id": "SITE-002",
+    "name": "Bhitarkanika",
+    "state": "Odisha",
+    "latitude": 20.73,
+    "longitude": 86.87,
+    "area_hectares": 672,
+    "dominant_species": [
+      "Rhizophora mucronata",
+      "Avicennia officinalis"
+    ],
+    "status": "active",
+    "last_verified": null,
+    "last_canopy_cover": null,
+    "total_credits_minted": 0,
+    "verification_count": 0
+  },
+  {
+    "id": "SITE-003",
+    "name": "Pichavaram",
+    "state": "Tamil Nadu",
+    "latitude": 11.43,
+    "longitude": 79.78,
+    "area_hectares": 1100,
+    "dominant_species": [
+      "Avicennia marina",
+      "Rhizophora apiculata"
+    ],
+    "status": "active",
+    "last_verified": null,
+    "last_canopy_cover": null,
+    "total_credits_minted": 0,
+    "verification_count": 0
+  },
+  {
+    "id": "SITE-004",
+    "name": "Gulf of Kutch Marine NP",
+    "state": "Gujarat",
+    "latitude": 22.4,
+    "longitude": 69.6,
+    "area_hectares": 458,
+    "dominant_species": [
+      "Avicennia marina"
+    ],
+    "status": "active",
+    "last_verified": "2026-08-25T07:04:53.829384+00:00",
+    "last_canopy_cover": 54.67,
+    "total_credits_minted": 645,
+    "verification_count": 2
+  }
+]

@@ -1,0 +1,106 @@
+[
+  {
+    "index": 0,
+    "timestamp": "2026-01-01T00:00:00Z",
+    "action": "GENESIS",
+    "site_id": null,
+    "data": {
+      "message": "Blue Carbon Registry - Genesis Block"
+    },
+    "previous_hash": "0",
+    "hash": "94e00ed25efa08be1b4aec52718d7fec690524b2336d8cde7f6d3b07c2b62cf9"
+  },
+  {
+    "index": 1,
+    "timestamp": "2026-07-15T10:30:00Z",
+    "action": "MINT",
+    "site_id": "SITE-004",
+    "data": {
+      "credits_minted": 888888,
+      "tradeable": 116,
+      "buffer": 29,
+      "verification_canopy": 78.5
+    },
+    "previous_hash": "94e00ed25efa08be1b4aec52718d7fec690524b2336d8cde7f6d3b07c2b62cf9",
+    "hash": "d29b6b6714ac1f516200e9966107763b714725b2c82b6e2356a3860ca613bdcc"
+  },
+  {
+    "index": 2,
+    "timestamp": "2026-08-25T07:04:48.482719+00:00",
+    "action": "MINT",
+    "site_id": "SITE-001",
+    "data": {
+      "credits_minted": 500,
+      "tradeable": 400,
+      "buffer": 100,
+      "verification_canopy": 72.68
+    },
+    "previous_hash": "d29b6b6714ac1f516200e9966107763b714725b2c82b6e2356a3860ca613bdcc",
+    "hash": "a6cd01b3b6d3e87528a7f758017631275619f3f5893864ebc9c131212d3b36ca"
+  },
+  {
+    "index": 3,
+    "timestamp": "2026-08-25T07:04:50.081944+00:00",
+    "action": "REVERSAL_BURN",
+    "site_id": "SITE-004",
+    "data": {
+      "canopy_drop_percent": 30.35,
+      "previous_canopy": 78.5,
+      "current_canopy": 54.67,
+      "credits_burned": 8,
+      "reserves_remaining": 21
+    },
+    "previous_hash": "a6cd01b3b6d3e87528a7f758017631275619f3f5893864ebc9c131212d3b36ca",
+    "hash": "96794c56b7d92805c1c5e820182bdd9a7e13b266a7cf029f03c0ce8770d33139"
+  },
+  {
+    "index": 4,
+    "timestamp": "2026-08-25T07:04:50.082887+00:00",
+    "action": "MINT",
+    "site_id": "SITE-004",
+    "data": {
+      "credits_minted": 500,
+      "tradeable": 400,
+      "buffer": 100,
+      "verification_canopy": 54.67
+    },
+    "previous_hash": "96794c56b7d92805c1c5e820182bdd9a7e13b266a7cf029f03c0ce8770d33139",
+    "hash": "e53125ec20606c06dc0bad0794072c8a9c52268c3d247b93d7041ade248847f1"
+  },
+  {
+    "index": 5,
+    "timestamp": "2026-08-25T07:04:53.912721+00:00",
+    "action": "RETIREMENT",
+    "site_id": "SITE-004",
+    "data": {
+      "credit_id": "BCR-SITE004-001",
+      "previous_status": "tradeable"
+    },
+    "previous_hash": "e53125ec20606c06dc0bad0794072c8a9c52268c3d247b93d7041ade248847f1",
+    "hash": "166650f38a6b330a7c3a11da593d3b543ede90f45344e2d42af42bf57960a267"
+  },
+  {
+    "index": 6,
+    "timestamp": "2026-08-25T07:25:17.652749+00:00",
+    "action": "RETIREMENT",
+    "site_id": "SITE-004",
+    "data": {
+      "credit_id": "BCR-SITE004-002",
+      "previous_status": "tradeable"
+    },
+    "previous_hash": "166650f38a6b330a7c3a11da593d3b543ede90f45344e2d42af42bf57960a267",
+    "hash": "939fc813eab73c8dece7ae2734e52489e375ac0dbfb140d8004bd4d186c1298d"
+  },
+  {
+    "index": 7,
+    "timestamp": "2026-08-25T07:25:21.320284+00:00",
+    "action": "RETIREMENT",
+    "site_id": "SITE-004",
+    "data": {
+      "credit_id": "BCR-SITE004-003",
+      "previous_status": "tradeable"
+    },
+    "previous_hash": "939fc813eab73c8dece7ae2734e52489e375ac0dbfb140d8004bd4d186c1298d",
+    "hash": "8e69d3f37ee5422c642958d2fb2babbd6a9b151e20132d40a9d811b4c40c7916"
+  }
+]

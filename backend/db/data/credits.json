@@ -1,0 +1,6727 @@
+[
+  {
+    "id": "BCR-SITE004-001",
+    "site_id": "SITE-004",
+    "status": "retired"
+  },
+  {
+    "id": "BCR-SITE004-002",
+    "site_id": "SITE-004",
+    "status": "retired"
+  },
+  {
+    "id": "BCR-SITE004-003",
+    "site_id": "SITE-004",
+    "status": "retired"
+  },
+  {
+    "id": "BCR-SITE004-004",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-005",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-006",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-007",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-008",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-009",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-010",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-011",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-012",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-013",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-014",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-015",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-016",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-017",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-018",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-019",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-020",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-021",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-022",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-023",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-024",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-025",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-026",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-027",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-028",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-029",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-030",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-031",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-032",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-033",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-034",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-035",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-036",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-037",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-038",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-039",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-040",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-041",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-042",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-043",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-044",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-045",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-046",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-047",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-048",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-049",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-050",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-051",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-052",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-053",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-054",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-055",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-056",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-057",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-058",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-059",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-060",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-061",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-062",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-063",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-064",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-065",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-066",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-067",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-068",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-069",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-070",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-071",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-072",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-073",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-074",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-075",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-076",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-077",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-078",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-079",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-080",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-081",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-082",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-083",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-084",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-085",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-086",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-087",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-088",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-089",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-090",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-091",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-092",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-093",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-094",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-095",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-096",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-097",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-098",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-099",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-100",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-101",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-102",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-103",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-104",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-105",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-106",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-107",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-108",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-109",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-110",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-111",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-112",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-113",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-114",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-115",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-116",
+    "site_id": "SITE-004",
+    "status": "tradeable"
+  },
+  {
+    "id": "BCR-SITE004-117",
+    "site_id": "SITE-004",
+    "status": "burned_reversal"
+  },
+  {
+    "id": "BCR-SITE004-118",
+    "site_id": "SITE-004",
+    "status": "burned_reversal"
+  },
+  {
+    "id": "BCR-SITE004-119",
+    "site_id": "SITE-004",
+    "status": "burned_reversal"
+  },
+  {
+    "id": "BCR-SITE004-120",
+    "site_id": "SITE-004",
+    "status": "burned_reversal"
+  },
+  {
+    "id": "BCR-SITE004-121",
+    "site_id": "SITE-004",
+    "status": "burned_reversal"
+  },
+  {
+    "id": "BCR-SITE004-122",
+    "site_id": "SITE-004",
+    "status": "burned_reversal"
+  },
+  {
+    "id": "BCR-SITE004-123",
+    "site_id": "SITE-004",
+    "status": "burned_reversal"
+  },
+  {
+    "id": "BCR-SITE004-124",
+    "site_id": "SITE-004",
+    "status": "burned_reversal"
+  },
+  {
+    "id": "BCR-SITE004-125",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve"
+  },
+  {
+    "id": "BCR-SITE004-126",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve"
+  },
+  {
+    "id": "BCR-SITE004-127",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve"
+  },
+  {
+    "id": "BCR-SITE004-128",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve"
+  },
+  {
+    "id": "BCR-SITE004-129",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve"
+  },
+  {
+    "id": "BCR-SITE004-130",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve"
+  },
+  {
+    "id": "BCR-SITE004-131",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve"
+  },
+  {
+    "id": "BCR-SITE004-132",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve"
+  },
+  {
+    "id": "BCR-SITE004-133",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve"
+  },
+  {
+    "id": "BCR-SITE004-134",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve"
+  },
+  {
+    "id": "BCR-SITE004-135",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve"
+  },
+  {
+    "id": "BCR-SITE004-136",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve"
+  },
+  {
+    "id": "BCR-SITE004-137",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve"
+  },
+  {
+    "id": "BCR-SITE004-138",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve"
+  },
+  {
+    "id": "BCR-SITE004-139",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve"
+  },
+  {
+    "id": "BCR-SITE004-140",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve"
+  },
+  {
+    "id": "BCR-SITE004-141",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve"
+  },
+  {
+    "id": "BCR-SITE004-142",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve"
+  },
+  {
+    "id": "BCR-SITE004-143",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve"
+  },
+  {
+    "id": "BCR-SITE004-144",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve"
+  },
+  {
+    "id": "BCR-SITE004-145",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve"
+  },
+  {
+    "id": "BCR-SITE-001-001",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.483528+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-002",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.485157+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-003",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.486587+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-004",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.487761+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-005",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.490115+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-006",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.491840+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-007",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.493142+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-008",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.494270+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-009",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.495557+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-010",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.496638+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-011",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.497798+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-012",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.499001+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-013",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.500209+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-014",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.501257+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-015",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.502471+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-016",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.503850+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-017",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.505390+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-018",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.506708+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-019",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.508279+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-020",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.509581+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-021",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.510940+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-022",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.512241+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-023",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.513503+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-024",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.514677+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-025",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.515918+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-026",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.517216+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-027",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.518716+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-028",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.520284+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-029",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.521613+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-030",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.522867+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-031",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.524113+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-032",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.525569+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-033",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.527095+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-034",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.528449+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-035",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.530160+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-036",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.531541+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-037",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.533077+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-038",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.534371+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-039",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.536075+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-040",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.537495+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-041",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.539064+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-042",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.540793+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-043",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.542230+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-044",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.543928+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-045",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.545395+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-046",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.547062+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-047",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.548586+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-048",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.550727+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-049",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.552644+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-050",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.554097+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-051",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.555679+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-052",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.557148+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-053",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.558533+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-054",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.560025+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-055",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.561507+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-056",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.563338+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-057",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.565027+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-058",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.566698+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-059",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.569267+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-060",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.570963+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-061",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.572556+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-062",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.574087+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-063",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.575551+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-064",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.577062+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-065",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.578754+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-066",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.580639+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-067",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.582289+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-068",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.584084+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-069",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.585814+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-070",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.587528+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-071",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.589329+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-072",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.591053+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-073",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.592878+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-074",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.594552+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-075",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.596273+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-076",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.598246+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-077",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.600123+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-078",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.601851+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-079",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.603650+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-080",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.605480+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-081",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.607409+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-082",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.609401+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-083",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.611168+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-084",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.613015+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-085",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.614693+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-086",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.616378+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-087",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.617958+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-088",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.619818+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-089",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.621590+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-090",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.623832+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-091",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.625774+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-092",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.627438+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-093",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.629417+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-094",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.631607+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-095",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.633271+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-096",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.635045+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-097",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.636937+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-098",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.638673+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-099",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.640482+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-100",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.642743+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-101",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.645275+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-102",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.647775+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-103",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.649969+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-104",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.651878+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-105",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.653851+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-106",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.656891+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-107",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.658797+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-108",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.660762+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-109",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.662693+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-110",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.664471+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-111",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.666390+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-112",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.668441+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-113",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.670459+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-114",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.672720+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-115",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.674742+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-116",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.676780+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-117",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.679243+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-118",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.681505+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-119",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.683417+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-120",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.685466+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-121",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.687364+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-122",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.689643+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-123",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.691765+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-124",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.693678+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-125",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.695535+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-126",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.697344+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-127",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.699564+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-128",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.701550+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-129",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.703865+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-130",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.705918+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-131",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.708692+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-132",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.710853+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-133",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.713086+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-134",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.715548+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-135",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.717867+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-136",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.719939+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-137",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.722079+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-138",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.725128+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-139",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.727300+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-140",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.729652+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-141",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.731781+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-142",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.734066+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-143",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.736266+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-144",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.738647+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-145",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.740949+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-146",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.743453+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-147",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.745562+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-148",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.747870+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-149",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.750197+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-150",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.752274+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-151",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.754708+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-152",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.757194+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-153",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.759880+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-154",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.762536+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-155",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.764790+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-156",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.766891+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-157",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.769007+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-158",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.771732+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-159",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.774150+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-160",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.776544+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-161",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.778844+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-162",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.780918+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-163",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.783481+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-164",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.786430+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-165",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.788740+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-166",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.791100+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-167",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.793248+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-168",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.795633+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-169",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.798082+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-170",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.800582+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-171",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.803082+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-172",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.805478+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-173",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.807875+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-174",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.810519+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-175",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.813097+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-176",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.815559+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-177",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.818108+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-178",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.820957+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-179",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.823173+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-180",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.825378+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-181",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.827790+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-182",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.830198+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-183",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.832785+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-184",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.835272+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-185",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.837855+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-186",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.840454+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-187",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.843101+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-188",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.845603+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-189",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.848111+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-190",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.850867+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-191",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.853803+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-192",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.856308+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-193",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.858709+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-194",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.861140+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-195",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.863637+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-196",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.866307+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-197",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.869069+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-198",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.871446+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-199",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.874205+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-200",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.876546+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-201",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.879098+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-202",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.881548+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-203",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.884296+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-204",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.886952+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-205",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.889722+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-206",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.892303+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-207",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.894839+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-208",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.899240+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-209",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.901705+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-210",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.904173+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-211",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.906831+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-212",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.909698+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-213",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.912558+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-214",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.916232+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-215",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.919125+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-216",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.922009+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-217",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.924697+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-218",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.927334+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-219",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.930311+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-220",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.933138+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-221",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.935918+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-222",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.938757+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-223",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.941578+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-224",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.944891+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-225",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.947889+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-226",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.950946+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-227",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.953610+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-228",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.956292+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-229",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.959031+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-230",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.962848+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-231",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.965526+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-232",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.968232+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-233",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.970774+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-234",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.973464+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-235",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.976641+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-236",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.979735+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-237",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.982566+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-238",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.985399+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-239",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.988382+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-240",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.991301+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-241",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.995258+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-242",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:48.998763+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-243",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.001786+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-244",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.004670+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-245",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.007352+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-246",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.010095+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-247",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.012940+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-248",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.015686+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-249",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.018652+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-250",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.021649+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-251",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.025947+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-252",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.029614+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-253",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.032860+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-254",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.036951+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-255",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.040679+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-256",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.043918+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-257",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.046702+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-258",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.049544+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-259",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.052397+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-260",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.055285+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-261",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.058768+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-262",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.062138+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-263",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.066037+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-264",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.069255+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-265",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.072177+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-266",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.075062+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-267",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.078280+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-268",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.082314+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-269",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.085574+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-270",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.091448+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-271",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.096069+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-272",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.099562+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-273",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.103382+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-274",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.106386+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-275",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.109491+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-276",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.112188+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-277",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.115033+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-278",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.119571+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-279",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.123163+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-280",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.126215+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-281",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.129161+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-282",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.132527+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-283",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.135668+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-284",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.138786+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-285",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.142025+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-286",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.144993+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-287",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.148292+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-288",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.151844+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-289",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.155094+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-290",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.158264+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-291",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.161592+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-292",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.164591+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-293",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.167939+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-294",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.171422+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-295",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.174744+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-296",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.177644+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-297",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.180956+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-298",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.183850+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-299",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.186812+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-300",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.190094+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-301",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.193506+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-302",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.196937+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-303",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.200330+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-304",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.203499+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-305",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.206598+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-306",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.210433+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-307",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.214593+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-308",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.217588+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-309",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.220780+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-310",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.223759+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-311",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.227687+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-312",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.231155+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-313",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.234531+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-314",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.237869+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-315",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.241051+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-316",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.244433+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-317",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.247894+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-318",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.251372+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-319",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.254654+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-320",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.257618+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-321",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.261629+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-322",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.264916+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-323",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.268320+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-324",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.271632+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-325",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.275152+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-326",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.278687+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-327",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.281819+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-328",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.284863+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-329",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.287989+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-330",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.291557+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-331",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.294847+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-332",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.298549+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-333",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.302018+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-334",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.305793+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-335",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.309357+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-336",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.312864+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-337",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.315919+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-338",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.319218+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-339",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.323036+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-340",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.326984+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-341",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.330243+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-342",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.333628+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-343",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.337271+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-344",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.341212+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-345",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.344716+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-346",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.348132+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-347",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.351961+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-348",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.355554+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-349",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.359154+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-350",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.364202+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-351",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.367652+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-352",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.371077+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-353",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.374972+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-354",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.378709+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-355",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.382282+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-356",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.385844+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-357",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.389399+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-358",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.393134+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-359",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.396912+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-360",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.402555+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-361",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.406388+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-362",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.410364+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-363",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.413972+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-364",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.418033+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-365",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.421558+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-366",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.425235+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-367",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.428927+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-368",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.432837+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-369",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.436551+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-370",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.440313+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-371",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.443935+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-372",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.447942+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-373",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.451739+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-374",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.455478+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-375",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.459707+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-376",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.463398+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-377",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.467600+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-378",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.471419+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-379",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.475061+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-380",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.478999+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-381",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.482921+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-382",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.486961+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-383",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.490722+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-384",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.494398+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-385",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.498191+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-386",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.502109+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-387",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.506225+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-388",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.510074+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-389",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.514036+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-390",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.517803+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-391",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.521731+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-392",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.525774+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-393",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.529726+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-394",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.533330+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-395",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.537824+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-396",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.541919+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-397",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.546027+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-398",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.550009+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-399",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.554704+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-400",
+    "site_id": "SITE-001",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:49.558812+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-401",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.562396+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-402",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.565988+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-403",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.570030+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-404",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.574093+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-405",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.577703+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-406",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.581327+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-407",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.584928+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-408",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.589012+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-409",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.593250+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-410",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.597281+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-411",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.601359+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-412",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.605710+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-413",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.610216+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-414",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.614436+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-415",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.618718+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-416",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.622928+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-417",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.627076+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-418",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.631372+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-419",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.634932+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-420",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.639500+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-421",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.643305+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-422",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.646986+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-423",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.650892+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-424",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.656261+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-425",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.660670+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-426",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.664503+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-427",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.668346+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-428",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.672349+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-429",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.676191+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-430",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.680066+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-431",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.684021+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-432",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.688280+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-433",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.691982+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-434",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.695854+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-435",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.700618+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-436",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.705036+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-437",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.709437+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-438",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.713553+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-439",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.717767+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-440",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.721973+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-441",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.726312+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-442",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.730650+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-443",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.734996+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-444",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.738707+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-445",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.743114+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-446",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.747839+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-447",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.752415+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-448",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.756732+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-449",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.761376+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-450",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.765343+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-451",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.769452+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-452",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.773583+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-453",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.777880+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-454",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.782389+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-455",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.786870+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-456",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.791206+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-457",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.796605+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-458",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.801011+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-459",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.804845+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-460",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.808789+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-461",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.813181+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-462",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.817626+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-463",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.822755+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-464",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.826841+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-465",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.831096+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-466",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.835589+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-467",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.840023+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-468",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.844569+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-469",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.848736+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-470",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.853081+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-471",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.857976+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-472",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.863395+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-473",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.867597+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-474",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.871801+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-475",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.876331+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-476",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.880818+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-477",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.885471+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-478",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.889899+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-479",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.894323+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-480",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.898967+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-481",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.903549+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-482",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.907959+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-483",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.912709+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-484",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.916862+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-485",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.921743+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-486",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.925814+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-487",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.930288+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-488",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.935260+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-489",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.940554+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-490",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.945301+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-491",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.949760+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-492",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.954395+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-493",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.959016+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-494",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.963838+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-495",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.971853+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-496",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.977134+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-497",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.981789+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-498",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.986865+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-499",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.991654+00:00"
+  },
+  {
+    "id": "BCR-SITE-001-500",
+    "site_id": "SITE-001",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:49.995867+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-146",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.083403+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-147",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.087635+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-148",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.092954+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-149",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.097187+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-150",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.101342+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-151",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.105812+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-152",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.110267+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-153",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.114983+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-154",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.119393+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-155",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.123746+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-156",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.128142+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-157",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.132307+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-158",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.136920+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-159",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.141631+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-160",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.146211+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-161",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.150876+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-162",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.155140+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-163",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.160270+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-164",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.165094+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-165",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.171460+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-166",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.176023+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-167",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.180365+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-168",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.184804+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-169",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.189468+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-170",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.194135+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-171",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.198975+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-172",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.204528+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-173",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.209226+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-174",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.213838+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-175",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.218409+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-176",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.223047+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-177",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.227837+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-178",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.232502+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-179",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.237116+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-180",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.242000+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-181",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.246917+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-182",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.251400+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-183",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.256549+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-184",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.261159+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-185",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.265932+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-186",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.271286+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-187",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.277757+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-188",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.283158+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-189",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.288850+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-190",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.294013+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-191",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.299030+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-192",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.303456+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-193",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.308069+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-194",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.312880+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-195",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.317724+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-196",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.322793+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-197",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.327248+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-198",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.331879+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-199",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.336650+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-200",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.342036+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-201",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.346960+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-202",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.353484+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-203",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.358203+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-204",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.363254+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-205",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.368419+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-206",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.374590+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-207",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.380104+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-208",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.385383+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-209",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.391059+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-210",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.396149+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-211",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.403027+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-212",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.407961+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-213",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.412932+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-214",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.417884+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-215",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.423061+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-216",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.428183+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-217",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.433550+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-218",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.438739+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-219",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.443801+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-220",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.449062+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-221",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.453988+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-222",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.459158+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-223",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.464332+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-224",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.469700+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-225",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.475138+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-226",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.480116+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-227",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.484931+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-228",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.489960+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-229",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.494957+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-230",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.499843+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-231",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.504581+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-232",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.509194+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-233",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.514072+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-234",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.518993+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-235",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.523844+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-236",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.528931+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-237",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.533898+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-238",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.538923+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-239",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.544522+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-240",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.549658+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-241",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.555231+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-242",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.560383+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-243",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.565545+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-244",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.571077+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-245",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.576303+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-246",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.581452+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-247",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.586349+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-248",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.591374+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-249",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.596881+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-250",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.602211+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-251",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.607396+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-252",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.612693+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-253",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.617840+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-254",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.624020+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-255",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.629052+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-256",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.634220+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-257",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.639468+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-258",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.644510+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-259",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.649545+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-260",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.655415+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-261",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.660406+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-262",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.665867+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-263",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.671900+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-264",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.676953+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-265",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.682316+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-266",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.687957+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-267",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.692773+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-268",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.697911+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-269",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.703406+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-270",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.708831+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-271",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.713847+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-272",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.719190+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-273",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.724851+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-274",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.730423+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-275",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.735496+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-276",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.740587+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-277",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.745688+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-278",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.754160+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-279",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.761692+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-280",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.769993+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-281",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.776496+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-282",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.783787+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-283",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.790994+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-284",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.796901+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-285",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.803117+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-286",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.810763+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-287",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.817084+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-288",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.822884+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-289",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.829092+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-290",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.835498+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-291",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.841549+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-292",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.848935+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-293",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.855062+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-294",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.861353+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-295",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.867743+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-296",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.874129+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-297",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.880100+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-298",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.886366+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-299",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.892261+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-300",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.898502+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-301",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.904867+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-302",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.911371+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-303",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.918317+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-304",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.924488+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-305",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.930922+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-306",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.938673+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-307",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.945061+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-308",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.952276+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-309",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.960960+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-310",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.967855+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-311",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.974014+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-312",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.982338+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-313",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.989200+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-314",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:50.998001+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-315",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.004184+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-316",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.011451+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-317",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.019806+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-318",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.028035+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-319",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.034436+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-320",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.041534+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-321",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.048303+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-322",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.055280+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-323",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.061946+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-324",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.068061+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-325",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.074451+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-326",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.081253+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-327",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.088805+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-328",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.095843+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-329",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.102458+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-330",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.109933+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-331",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.117774+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-332",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.125218+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-333",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.132329+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-334",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.138877+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-335",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.147490+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-336",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.157065+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-337",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.164399+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-338",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.171816+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-339",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.180042+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-340",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.187910+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-341",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.194994+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-342",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.201890+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-343",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.209321+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-344",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.216498+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-345",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.223377+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-346",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.231528+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-347",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.239613+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-348",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.246646+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-349",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.253327+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-350",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.262165+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-351",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.269027+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-352",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.276545+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-353",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.285387+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-354",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.292153+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-355",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.298925+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-356",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.306253+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-357",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.314659+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-358",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.324276+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-359",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.330948+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-360",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.337593+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-361",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.345073+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-362",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.352623+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-363",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.360310+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-364",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.369659+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-365",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.378484+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-366",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.385555+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-367",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.394375+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-368",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.401381+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-369",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.408948+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-370",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.418539+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-371",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.426655+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-372",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.433541+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-373",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.441141+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-374",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.449561+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-375",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.457588+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-376",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.463928+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-377",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.470854+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-378",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.477785+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-379",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.484441+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-380",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.491300+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-381",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.498696+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-382",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.505536+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-383",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.512610+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-384",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.520289+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-385",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.527271+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-386",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.533847+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-387",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.540501+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-388",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.547834+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-389",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.554745+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-390",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.561784+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-391",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.569808+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-392",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.576766+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-393",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.584026+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-394",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.590941+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-395",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.600547+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-396",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.608436+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-397",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.615686+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-398",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.623416+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-399",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.631881+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-400",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.638956+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-401",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.646496+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-402",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.653954+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-403",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.661069+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-404",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.668039+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-405",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.675427+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-406",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.684190+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-407",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.692419+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-408",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.699355+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-409",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.707832+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-410",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.714677+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-411",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.722289+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-412",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.730282+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-413",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.738543+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-414",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.747229+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-415",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.755057+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-416",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.765894+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-417",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.775644+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-418",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.784390+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-419",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.792215+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-420",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.801311+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-421",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.811163+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-422",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.819854+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-423",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.830137+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-424",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.842032+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-425",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.851125+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-426",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.859961+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-427",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.870346+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-428",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.880191+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-429",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.889541+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-430",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.900067+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-431",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.908915+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-432",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.916934+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-433",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.924681+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-434",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.933519+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-435",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.943243+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-436",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.953822+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-437",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.961713+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-438",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.971572+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-439",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.981301+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-440",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.990063+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-441",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:51.999222+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-442",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.007077+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-443",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.015043+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-444",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.022824+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-445",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.031348+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-446",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.039265+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-447",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.047732+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-448",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.055952+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-449",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.066254+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-450",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.076874+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-451",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.089194+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-452",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.097042+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-453",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.105888+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-454",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.115090+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-455",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.124279+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-456",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.133682+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-457",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.142066+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-458",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.149744+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-459",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.158230+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-460",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.167603+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-461",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.176497+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-462",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.183515+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-463",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.191513+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-464",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.199702+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-465",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.207595+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-466",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.216538+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-467",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.223944+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-468",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.232827+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-469",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.240698+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-470",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.248912+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-471",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.258691+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-472",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.265898+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-473",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.274745+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-474",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.283284+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-475",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.293307+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-476",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.300496+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-477",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.308115+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-478",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.317527+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-479",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.325714+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-480",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.333625+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-481",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.343087+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-482",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.358453+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-483",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.370602+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-484",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.378736+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-485",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.389279+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-486",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.398891+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-487",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.407603+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-488",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.415080+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-489",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.423735+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-490",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.431754+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-491",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.439240+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-492",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.446934+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-493",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.455345+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-494",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.463011+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-495",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.471091+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-496",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.480400+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-497",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.488681+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-498",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.498759+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-499",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.507794+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-500",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.515208+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-501",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.523263+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-502",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.531159+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-503",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.538978+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-504",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.547006+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-505",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.554545+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-506",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.562238+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-507",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.570074+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-508",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.577929+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-509",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.586092+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-510",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.594280+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-511",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.605778+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-512",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.613785+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-513",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.621746+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-514",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.629737+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-515",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.637672+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-516",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.645802+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-517",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.654145+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-518",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.661873+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-519",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.670001+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-520",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.678167+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-521",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.686356+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-522",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.694505+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-523",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.702836+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-524",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.711236+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-525",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.719721+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-526",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.728598+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-527",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.735936+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-528",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.743737+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-529",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.752384+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-530",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.760367+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-531",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.768404+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-532",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.777101+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-533",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.785768+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-534",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.793789+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-535",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.801674+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-536",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.810461+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-537",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.818614+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-538",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.826677+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-539",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.835370+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-540",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.843319+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-541",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.851325+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-542",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.859127+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-543",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.867507+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-544",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.877395+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-545",
+    "site_id": "SITE-004",
+    "status": "tradeable",
+    "minted_at": "2026-08-25T07:04:52.887889+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-546",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:52.896539+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-547",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:52.904326+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-548",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:52.913369+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-549",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:52.921592+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-550",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:52.929967+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-551",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:52.938353+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-552",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:52.946163+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-553",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:52.955371+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-554",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:52.963805+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-555",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:52.972174+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-556",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:52.980223+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-557",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:52.988955+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-558",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:52.999175+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-559",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.009144+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-560",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.017480+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-561",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.029210+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-562",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.040958+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-563",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.050059+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-564",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.058932+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-565",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.069708+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-566",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.078025+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-567",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.086877+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-568",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.095648+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-569",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.104285+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-570",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.113076+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-571",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.121156+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-572",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.130578+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-573",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.138828+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-574",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.147837+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-575",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.157288+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-576",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.166219+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-577",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.174818+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-578",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.184917+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-579",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.194747+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-580",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.203641+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-581",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.214666+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-582",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.223375+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-583",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.231783+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-584",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.241462+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-585",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.250841+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-586",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.260303+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-587",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.269575+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-588",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.278231+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-589",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.287578+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-590",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.295976+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-591",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.307172+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-592",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.317185+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-593",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.325788+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-594",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.334450+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-595",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.345399+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-596",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.355334+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-597",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.364020+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-598",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.372747+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-599",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.385757+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-600",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.394227+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-601",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.403345+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-602",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.414183+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-603",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.424641+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-604",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.434317+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-605",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.443523+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-606",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.452454+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-607",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.461525+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-608",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.471244+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-609",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.480867+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-610",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.490588+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-611",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.501035+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-612",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.509783+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-613",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.519440+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-614",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.529223+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-615",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.537661+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-616",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.546692+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-617",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.556796+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-618",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.565752+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-619",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.574209+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-620",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.582715+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-621",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.595451+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-622",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.603947+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-623",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.614679+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-624",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.624597+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-625",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.633893+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-626",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.642784+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-627",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.651343+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-628",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.661333+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-629",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.670976+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-630",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.682832+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-631",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.693634+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-632",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.702070+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-633",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.711462+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-634",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.720665+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-635",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.729422+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-636",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.738193+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-637",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.747356+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-638",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.756132+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-639",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.765137+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-640",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.774548+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-641",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.784758+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-642",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.794081+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-643",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.803321+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-644",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.812069+00:00"
+  },
+  {
+    "id": "BCR-SITE-004-645",
+    "site_id": "SITE-004",
+    "status": "held_in_reserve",
+    "minted_at": "2026-08-25T07:04:53.820466+00:00"
+  }
+]
